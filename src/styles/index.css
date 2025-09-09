@@ -1,0 +1,13 @@
+:root {
+  --background: hsl(0 0% 100%);
+  --foreground: hsl(222 84% 4.9%);
+  --primary: hsl(221 83% 53%);
+  --border: hsl(214.3 31.8% 91.4%);
+}
+
+.dark {
+  --background: hsl(222.2 84% 4.9%);
+  --foreground: hsl(210 40% 98%);
+  --primary: hsl(217.2 91.2% 59.8%);
+  --border: hsl(217.2 32.6% 17.5%);
+}
